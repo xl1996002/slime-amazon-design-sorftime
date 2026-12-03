@@ -1,0 +1,4 @@
+interface:
+  display_name: "竞品图片卖点分析"
+  short_description: "分析竞品主图、附图和A+的卖点表达与展示优先级"
+  default_prompt: "使用 $amazon-competitor-creative-research，通过 Sorftime MCP 查询这些竞品的页面内容，将证据和卖点分析保存到本地项目。"

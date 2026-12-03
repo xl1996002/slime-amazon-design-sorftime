@@ -1,0 +1,6 @@
+interface:
+  display_name: "史莱姆亚马逊设计 · Sorftime 本地版"
+  short_description: "通过 Sorftime 取数，制作亚马逊主图与 A+ 并保存到本地"
+  default_prompt: "使用 $amazon-ai-design-workflow-orchestrator，读取这个项目的产品资料，按目标站点用 Sorftime MCP 获取亚马逊信息，并把调研、提示词、图片和质检保存到项目的输出目录。Contract: FULL_FLOW by default; follow references/reference_discovery.md v2; continue selected-style production in the same task via $amazon-image-production-runner; apply BOUNDED_RATIO_EXPORT; preserve CONTROLLER_SINGLE_WRITER and ONE_WORKER_ONE_SLOT. An explicit legacy selected-style project with no workflow-version marker and neither preference artifact follows its existing path and must not fabricate ratings."
+policy:
+  allow_implicit_invocation: true

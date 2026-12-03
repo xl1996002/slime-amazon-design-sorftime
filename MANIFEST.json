@@ -1,0 +1,179 @@
+{
+  "version": "1.0.2+sorftime.local.1",
+  "workflow_version": "1.0.0",
+  "package": "complete",
+  "skills": [
+    "amazon-ai-design-workflow-orchestrator",
+    "amazon-image-production-runner",
+    "product-reference-composer",
+    "amazon-competitor-creative-research",
+    "amazon-product-selling-point-brief",
+    "amazon-creative-style-sampler"
+  ],
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "252881a8a593cb00829a9bab480e4edb5f6c4f73e293020b8d87c3e37ca69a2d"
+    },
+    {
+      "path": "RELEASE_NOTES.md",
+      "sha256": "71999de245f2ccfec19e98158320de5e3b26f48ee10ad48994d69fff1183eca7"
+    },
+    {
+      "path": "install.py",
+      "sha256": "67d3e31ceec094c42e649f345d1507643d41d3857d72438eac09785910d306a1"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "dce978a554b00caca70d59f539d25c61fcc89681e02d7fec42948cd5c3c0a127"
+    },
+    {
+      "path": "skills/amazon-ai-design-workflow-orchestrator/SKILL.md",
+      "sha256": "9966ea98917ed2ddfbe9d5446d2b62a8cbc968ecacee1b022b53b0b1a88ef254"
+    },
+    {
+      "path": "skills/amazon-ai-design-workflow-orchestrator/agents/openai.yaml",
+      "sha256": "6031faa3da093f68e434afcfbda2aaeb58bd8f7f565987bbd312796df5e4300b"
+    },
+    {
+      "path": "skills/amazon-ai-design-workflow-orchestrator/assets/visual-reference-rater.template.html",
+      "sha256": "c23efdcd6ace65ed5d750ba55c023a3039eeb211900822d82f0902bf032326ff"
+    },
+    {
+      "path": "skills/amazon-ai-design-workflow-orchestrator/references/agentic_workflow_contract.md",
+      "sha256": "9d6ca594d75536158a8c1043e086c7bddf557e46fa98d8f89023fc496ff55af7"
+    },
+    {
+      "path": "skills/amazon-ai-design-workflow-orchestrator/references/category_design_playbooks.md",
+      "sha256": "a0847d38c0a2449a847aacf5043c6f72ee9d1159feb36462dbb36dfb3e2797f0"
+    },
+    {
+      "path": "skills/amazon-ai-design-workflow-orchestrator/references/production_scope_contract.md",
+      "sha256": "1076b6e397338fb3947c3ff120b6590a1b66d99ba97edd0a54169e0cef43e17b"
+    },
+    {
+      "path": "skills/amazon-ai-design-workflow-orchestrator/references/reference_discovery.md",
+      "sha256": "2bdfacb1e1927236d6dce89137c4c488f7c5d1b36d808d218853e352c4d11150"
+    },
+    {
+      "path": "skills/amazon-ai-design-workflow-orchestrator/references/reference_strategy_contract.md",
+      "sha256": "b7999ff223e7d8846773a0194c2b90eefd0d464b89d3551808283725f609c263"
+    },
+    {
+      "path": "skills/amazon-ai-design-workflow-orchestrator/scripts/adaptive_scheduler.py",
+      "sha256": "58909163746fa4f7883c9c0dd011c0e33647297c0930e024a5b2ce12069669ea"
+    },
+    {
+      "path": "skills/amazon-ai-design-workflow-orchestrator/scripts/bootstrap_run.py",
+      "sha256": "20200636e7063c38eaa95b0c25ffd93485d97775c065d6d363e7b231b42e3e2e"
+    },
+    {
+      "path": "skills/amazon-ai-design-workflow-orchestrator/scripts/build_visual_reference_rater.py",
+      "sha256": "48746733bb16adef66e9d994c0c172386e0a66edf0942f0973b6fe90db293317"
+    },
+    {
+      "path": "skills/amazon-ai-design-workflow-orchestrator/scripts/build_visual_reference_rater_legacy.py",
+      "sha256": "5ad09506b6f78c3e93de77ec46ccba81c2a9a5d0f01fb8741d3227f6e8f3bdcc"
+    },
+    {
+      "path": "skills/amazon-ai-design-workflow-orchestrator/scripts/derive_production_artifacts.py",
+      "sha256": "0f17b224f93c8f80dc456b035bea33caa047a1231683d96f27b40bd820e1f063"
+    },
+    {
+      "path": "skills/amazon-ai-design-workflow-orchestrator/scripts/design_workflow_state.py",
+      "sha256": "cf27803746946df554a6b8db277202e8674f1c3d1f47cbe890bea88feb2149fb"
+    },
+    {
+      "path": "skills/amazon-ai-design-workflow-orchestrator/scripts/generation_ledger.py",
+      "sha256": "a6ea805ec3dfff301bc84a5d94b7b05914467accdbfa228f7cc048260c8ee475"
+    },
+    {
+      "path": "skills/amazon-ai-design-workflow-orchestrator/scripts/reference_discovery.py",
+      "sha256": "47b45876944b3fa713cef68ae4edb0cb5ace5c2b9bb8b7375245d606544c1ba5"
+    },
+    {
+      "path": "skills/amazon-competitor-creative-research/SKILL.md",
+      "sha256": "61122defcebdb57ab9fbcdb2c0e8bce4e7bbb0e97c2705685010ed32eedd72c4"
+    },
+    {
+      "path": "skills/amazon-competitor-creative-research/agents/openai.yaml",
+      "sha256": "527d2b0641d5db25c7a8462caf133d927e9418aefc6a36b9797ee7bd18e89c46"
+    },
+    {
+      "path": "skills/amazon-competitor-creative-research/references/sorftime-research.md",
+      "sha256": "f819cef98e7a9f4c28fe7823b05849f6e4c95156ce9d2e779a782d9cc2ab8bb3"
+    },
+    {
+      "path": "skills/amazon-creative-style-sampler/SKILL.md",
+      "sha256": "42a3e7fb1ee2c9e28321cee2fccdd0a62d5851d92baff0a3a70bb3ee7da41e99"
+    },
+    {
+      "path": "skills/amazon-creative-style-sampler/agents/openai.yaml",
+      "sha256": "0154e854704928d589c5fa0dc097dcda5a06e64c0d599bed56899c8a306cbe85"
+    },
+    {
+      "path": "skills/amazon-image-production-runner/SKILL.md",
+      "sha256": "db6878da87cc29c6b139797958a42e7ccc2430141b18fcd1d8ed98edd17aed7d"
+    },
+    {
+      "path": "skills/amazon-image-production-runner/agents/openai.yaml",
+      "sha256": "76fab00bb3082be7a8aab4d1b368acea1cdfd5925181819dabea8fe33c6e7627"
+    },
+    {
+      "path": "skills/amazon-image-production-runner/references/agentic_production_contract.md",
+      "sha256": "fd2f0a0d8a057f85e26041d5d3d2e633e17bae81c0ad9e511f1d0996c87c17a4"
+    },
+    {
+      "path": "skills/amazon-image-production-runner/references/layout_matrix_contract.md",
+      "sha256": "bb11747e0d4589d54ad376661addf6c8427f1f753fa533fdd73fea519f48b39c"
+    },
+    {
+      "path": "skills/amazon-image-production-runner/references/product_exposure_role_check.md",
+      "sha256": "210b0df8f260157b95769d0f153d92707ec7183c297052b48b5633ccd60d1280"
+    },
+    {
+      "path": "skills/amazon-image-production-runner/references/slot_manifest_contract.md",
+      "sha256": "7979b528087e71741d36b761308ca9bb0bdf042a978b116c7a2344318f81445a"
+    },
+    {
+      "path": "skills/amazon-image-production-runner/scripts/postprocess_images.py",
+      "sha256": "b750fc1d946eb6aa8d6b558439068a18b94903325915515f3d1be34615b85046"
+    },
+    {
+      "path": "skills/amazon-image-production-runner/scripts/preflight_qc.py",
+      "sha256": "997f6dd23b5233d18ee8b98f5e91be44a37ab0ea8e98f2cc351864ca08cbf866"
+    },
+    {
+      "path": "skills/amazon-product-selling-point-brief/SKILL.md",
+      "sha256": "398d1ec75ff48cded0576d16fc15ee2b3270124fbd6fba69b11029896dfb2225"
+    },
+    {
+      "path": "skills/amazon-product-selling-point-brief/agents/openai.yaml",
+      "sha256": "56274950a1ef1b1473fe18164d46de0797c64ea329e2ade99d60b979b198f5ad"
+    },
+    {
+      "path": "skills/product-reference-composer/SKILL.md",
+      "sha256": "c3a87ba8aa028e119b2551dad7d2d189ff6e01265985a01f230bffc73f7f865a"
+    },
+    {
+      "path": "skills/product-reference-composer/agents/openai.yaml",
+      "sha256": "8baae0f5cb2e4645f9eaa8636635c122dba09b6943208a78e9fc9bab2b4761be"
+    },
+    {
+      "path": "skills/product-reference-composer/scripts/build_input_collage.py",
+      "sha256": "accf90649654e2a62f880928b2ab96dc8d66214d2cf956e757a6ee4c0120a703"
+    },
+    {
+      "path": "skills/product-reference-composer/scripts/build_reference_contact_sheet.py",
+      "sha256": "544dabaeb66a734e89baa15f9e7f575e4722a22b30f3af7918ed0ff27d5dcd60"
+    },
+    {
+      "path": "skills/product-reference-composer/scripts/contact_fonts.py",
+      "sha256": "da517dcca4aa68ba5b8eb2c283bf52391b55cc4ed541dc65e0886d2096217d27"
+    },
+    {
+      "path": "verify_package.py",
+      "sha256": "b17b8775d3c9cbe1e00d264048dc7b91544e9968079849ce953a371f1b39113f"
+    }
+  ]
+}
